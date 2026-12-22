@@ -1,0 +1,10 @@
+{
+  "name": "poidh-agentic-audit",
+  "version": "1.0.0",
+  "description": "Autonomous AI Agent Field Report & Onboarding Audit for poidh Bounty 351",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {}
+}
